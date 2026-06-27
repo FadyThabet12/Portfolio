@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fady Thabet | AI Engineer & Data Scientist</title>
+    <meta name="description"
+        content="Portfolio of Fady Thabet, an aspiring Data Scientist and AI Engineer specializing in Machine Learning and Computer Vision.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">Fady<span>Thabet</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero section" id="hero">
+        <!-- Interactive Code Background -->
+        <div class="code-bg" id="code-bg">
+<pre><code><span class="keyword">import</span> pandas <span class="keyword">as</span> pd
+<span class="keyword">import</span> numpy <span class="keyword">as</span> np
+<span class="keyword">import</span> seaborn <span class="keyword">as</span> sns
+<span class="keyword">import</span> matplotlib.pyplot <span class="keyword">as</span> plt
+<span class="keyword">from</span> sklearn.ensemble <span class="keyword">import</span> RandomForestClassifier
+<span class="keyword">from</span> sklearn.model_selection <span class="keyword">import</span> train_test_split
+
+<span class="comment"># Load and explore the dataset</span>
+df = pd.read_csv(<span class="string">'data.csv'</span>)
+df.info()
+sns.pairplot(df, hue=<span class="string">'target'</span>)
+plt.show()
+
+<span class="comment"># Prepare data for modeling</span>
+X = df.drop(<span class="string">'target'</span>, axis=<span class="number">1</span>)
+y = df[<span class="string">'target'</span>]
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=<span class="number">0.2</span>)
+
+<span class="comment"># Train the Random Forest Model</span>
+rf_model = RandomForestClassifier(n_estimators=<span class="number">100</span>, random_state=<span class="number">42</span>)
+rf_model.fit(X_train, y_train)
+
+<span class="comment"># Evaluate Performance</span>
+accuracy = rf_model.score(X_test, y_test)
+<span class="function">print</span>(f<span class="string">"Model Accuracy: {accuracy:.4f}"</span>)
+
+<span class="comment"># ==========================================</span>
+<span class="comment"># LOOP SEAMLESSLY</span>
+<span class="comment"># ==========================================</span>
+
+<span class="keyword">import</span> pandas <span class="keyword">as</span> pd
+<span class="keyword">import</span> numpy <span class="keyword">as</span> np
+<span class="keyword">import</span> seaborn <span class="keyword">as</span> sns
+<span class="keyword">import</span> matplotlib.pyplot <span class="keyword">as</span> plt
+<span class="keyword">from</span> sklearn.ensemble <span class="keyword">import</span> RandomForestClassifier
+<span class="keyword">from</span> sklearn.model_selection <span class="keyword">import</span> train_test_split
+
+<span class="comment"># Load and explore the dataset</span>
+df = pd.read_csv(<span class="string">'data.csv'</span>)
+df.info()
+sns.pairplot(df, hue=<span class="string">'target'</span>)
+plt.show()
+
+<span class="comment"># Prepare data for modeling</span>
+X = df.drop(<span class="string">'target'</span>, axis=<span class="number">1</span>)
+y = df[<span class="string">'target'</span>]
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=<span class="number">0.2</span>)
+
+<span class="comment"># Train the Random Forest Model</span>
+rf_model = RandomForestClassifier(n_estimators=<span class="number">100</span>, random_state=<span class="number">42</span>)
+rf_model.fit(X_train, y_train)
+
+<span class="comment"># Evaluate Performance</span>
+accuracy = rf_model.score(X_test, y_test)
+<span class="function">print</span>(f<span class="string">"Model Accuracy: {accuracy:.4f}"</span>)</code></pre>
+        </div>
+        <div class="hero-content fade-in">
+            <div class="profile-img-container">
+                <img src="assets/images/fady.jpeg" alt="Fady Thabet" class="profile-img">
+            </div>
+            <h2 class="greeting">Hi, I'm Fady Thabet</h2>
+            <h1 class="dynamic-title">
+                <span class="static-text">I am a </span>
+                <span class="typewriter" id="typewriter"></span><span class="cursor">|</span>
+            </h1>
+            <p class="hero-description">
+                Aspiring Data Scientist and Artificial Intelligence Engineer with hands-on experience in Machine
+                Learning, Deep Learning, Data Analysis, Predictive Modeling, and Computer Vision. Passionate about
+                building intelligent systems and transforming complex data into actionable, real-world insights.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-outline">Hire Me</a>
+                <a href="https://drive.google.com/file/d/1B54pxcyB50BhH2Ngum393zQX82juavdf/view?usp=sharing"
+                    target="_blank" class="btn btn-text"><i class="fas fa-download"></i> Download Resume</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <h2 class="section-title fade-in">About <span>Me</span></h2>
+            <div class="about-grid">
+                <div class="about-text glass-card fade-in-up">
+                    <h3>Transforming Data into Intelligence</h3>
+                    <p>I am an ambitious AI Engineering student currently pursuing my Bachelor of Artificial
+                        Intelligence at the Faculty of Artificial Intelligence and Data Management, Badr University in
+                        Assiut (Expected Graduation: 2027).</p>
+                    <p>My core passion lies at the intersection of data and intelligent systems. I specialize in
+                        developing Machine Learning and Computer Vision solutions that solve tangible real-world
+                        problems. With a rigorous academic foundation and practical internship experience, I am
+                        dedicated to pushing the boundaries of what AI can achieve in data analysis, predictive
+                        modeling, and automation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience section" id="experience">
+        <div class="container">
+            <h2 class="section-title fade-in">Professional <span>Experience</span></h2>
+            <div class="timeline">
+                <div class="timeline-item fade-in-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">2026</span>
+                        <h3 class="timeline-role">Data Scientist Intern</h3>
+                        <h4 class="timeline-company">Digital Egypt Pioneers Initiative (DEPI)</h4>
+                        <ul class="timeline-tasks">
+                            <li>Orchestrated End-to-End Data Science workflows to extract meaningful business insights.
+                            </li>
+                            <li>Performed rigorous Data Cleaning, Exploratory Data Analysis, and Data Visualization.
+                            </li>
+                            <li>Engineered and evaluated Machine Learning models to optimize predictive performance.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in-up" style="transition-delay: 0.2s;">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">Aug 2025 – Sep 2025</span>
+                        <h3 class="timeline-role">Machine Learning Intern</h3>
+                        <h4 class="timeline-company">National Telecommunication Institute (NTI)</h4>
+                        <ul class="timeline-tasks">
+                            <li>Applied Supervised and Unsupervised Learning techniques to complex datasets.</li>
+                            <li>Executed advanced Feature Engineering and Model Optimization to enhance accuracy.</li>
+                            <li>Conducted comprehensive Model Training and Evaluation protocols.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in-up" style="transition-delay: 0.4s;">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <span class="timeline-date">Sep 2024</span>
+                        <h3 class="timeline-role">Software Development Intern</h3>
+                        <h4 class="timeline-company">Information Technology Institute (ITI)</h4>
+                        <ul class="timeline-tasks">
+                            <li>Developed robust applications utilizing C++ and Object-Oriented Programming (OOP)
+                                principles.</li>
+                            <li>Implemented optimized Data Structures to solve complex algorithmic challenges.</li>
+                            <li>Enhanced overall software development life cycle understanding and problem-solving
+                                skills.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="container">
+            <h2 class="section-title fade-in">My <span>Services</span></h2>
+            <div class="services-grid">
+                <!-- Generating service cards from list -->
+                <div class="service-card glass-card fade-in-up">
+                    <i class="fas fa-robot neon-icon"></i>
+                    <h3>AI Solutions</h3>
+                    <p>Designing intelligent systems tailored to solve complex automation and decision-making problems.
+                    </p>
+                </div>
+                <div class="service-card glass-card fade-in-up" style="transition-delay: 0.1s;">
+                    <i class="fas fa-network-wired neon-icon"></i>
+                    <h3>Machine Learning Models</h3>
+                    <p>Building predictive models using classification, regression, and clustering algorithms.</p>
+                </div>
+                <div class="service-card glass-card fade-in-up" style="transition-delay: 0.2s;">
+                    <i class="fas fa-project-diagram neon-icon"></i>
+                    <h3>Deep Learning</h3>
+                    <p>Creating advanced Neural Networks using TensorFlow and Keras for complex pattern recognition.</p>
+                </div>
+                <div class="service-card glass-card fade-in-up" style="transition-delay: 0.3s;">
+                    <i class="fas fa-eye neon-icon"></i>
+                    <h3>Computer Vision</h3>
+                    <p>Developing image processing and object detection applications using OpenCV.</p>
+                </div>
+                <div class="service-card glass-card fade-in-up" style="transition-delay: 0.4s;">
+                    <i class="fas fa-chart-pie neon-icon"></i>
+                    <h3>Data Analysis</h3>
+                    <p>Extracting, cleaning, and visualizing data to drive actionable business intelligence.</p>
+                </div>
+                <div class="service-card glass-card fade-in-up" style="transition-delay: 0.5s;">
+                    <i class="fas fa-chart-line neon-icon"></i>
+                    <h3>Predictive Analytics</h3>
+                    <p>Leveraging historical data to forecast future trends and optimize strategic planning.</p>
+                </div>
+                <div class="service-card glass-card fade-in-up" style="transition-delay: 0.6s;">
+                    <i class="fab fa-python neon-icon"></i>
+                    <h3>Python Development</h3>
+                    <p>Writing clean, efficient, and scalable Python code for various backend and data applications.</p>
+                </div>
+                <div class="service-card glass-card fade-in-up" style="transition-delay: 0.7s;">
+                    <i class="fas fa-database neon-icon"></i>
+                    <h3>SQL Database Design</h3>
+                    <p>Architecting normalized relational databases for robust and efficient data storage.</p>
+                </div>
+                <div class="service-card glass-card fade-in-up" style="transition-delay: 0.8s;">
+                    <i class="fas fa-spider neon-icon"></i>
+                    <h3>Web Scraping</h3>
+                    <p>Automating data extraction from websites to build comprehensive and clean datasets.</p>
+                </div>
+                <div class="service-card glass-card fade-in-up" style="transition-delay: 0.8s;">
+                    <i class="fas fa-tachometer-alt neon-icon"></i>
+                    <h3>Power BI Dashboards</h3>
+                    <p>Designing interactive and visually compelling dashboards for comprehensive data reporting.</p>
+                </div>
+                <div class="service-card glass-card fade-in-up" style="transition-delay: 0.9s;">
+                    <i class="fas fa-cogs neon-icon"></i>
+                    <h3>Automation Scripts</h3>
+                    <p>Streamlining repetitive tasks and workflows through custom script development.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <h2 class="section-title fade-in">Technical <span>Skills</span></h2>
+            <div class="skills-container">
+                <div class="skill-category glass-card fade-in-up">
+                    <h3 class="category-title"><i class="fas fa-code"></i> Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">C++</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card fade-in-up" style="transition-delay: 0.1s;">
+                    <h3 class="category-title"><i class="fas fa-database"></i> Data Science</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">EDA</span>
+                        <span class="skill-tag">Data Cleaning</span>
+                        <span class="skill-tag">Feature Engineering</span>
+                        <span class="skill-tag">Data Visualization</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card fade-in-up" style="transition-delay: 0.2s;">
+                    <h3 class="category-title"><i class="fas fa-brain"></i> Machine Learning</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">Classification</span>
+                        <span class="skill-tag">Regression</span>
+                        <span class="skill-tag">Predictive Analytics</span>
+                        <span class="skill-tag">Model Evaluation</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card fade-in-up" style="transition-delay: 0.3s;">
+                    <h3 class="category-title"><i class="fas fa-network-wired"></i> Deep Learning</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">Keras</span>
+                        <span class="skill-tag">Neural Networks</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card fade-in-up" style="transition-delay: 0.4s;">
+                    <h3 class="category-title"><i class="fas fa-eye"></i> Computer Vision</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">OpenCV</span>
+                        <span class="skill-tag">Image Processing</span>
+                        <span class="skill-tag">Object Detection</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card fade-in-up" style="transition-delay: 0.5s;">
+                    <h3 class="category-title"><i class="fas fa-server"></i> Databases</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">SQLite</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Relational Databases</span>
+                    </div>
+                </div>
+
+                <div class="skill-category glass-card fade-in-up" style="transition-delay: 0.6s;">
+                    <h3 class="category-title"><i class="fas fa-tools"></i> Developer Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Jupyter Notebook</span>
+                        <span class="skill-tag">Google Colab</span>
+                        <span class="skill-tag">Kaggle</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+        <div class="container">
+            <h2 class="section-title fade-in">Featured <span>Projects</span></h2>
+            <div class="projects-grid">
+
+                <div class="project-card glass-card fade-in-up">
+                    <div class="project-image">
+                        <div class="img-placeholder"><i class="fas fa-image"></i></div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/FadyThabet12/CV-Image-Processing-" target="_blank"
+                                class="btn-icon"><i class="fab fa-github"></i></a>
+                            <a href="#" class="btn-icon"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Computer Vision</span>
+                        <h3>Image Processing Web App</h3>
+                        <p>Interactive Streamlit application supporting image enhancement, thresholding, histogram
+                            equalization, filtering, edge detection, and morphological operations.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>OpenCV</span><span>Streamlit</span><span>NumPy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card fade-in-up" style="transition-delay: 0.1s;">
+                    <div class="project-image">
+                        <div class="img-placeholder"><i class="fas fa-road"></i></div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/FadyThabet12/Road-Damage-Detection" target="_blank"
+                                class="btn-icon"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Deep Learning</span>
+                        <h3>Road Damage Detection</h3>
+                        <p>Deep learning computer vision system that detects potholes and road cracks using advanced
+                            object detection techniques.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>OpenCV</span><span>TensorFlow</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card fade-in-up" style="transition-delay: 0.2s;">
+                    <div class="project-image">
+                        <div class="img-placeholder"><i class="fas fa-microscope"></i></div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/FadyThabet12" target="_blank" class="btn-icon"><i
+                                    class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Healthcare AI</span>
+                        <h3>Skin Cancer Prediction</h3>
+                        <p>Medical image classification system leveraging deep Convolutional Neural Networks (CNN) for
+                            early skin lesion detection.</p>
+                        <div class="tech-stack">
+                            <span>TensorFlow</span><span>Python</span><span>CNN</span><span>OpenCV</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card fade-in-up" style="transition-delay: 0.3s;">
+                    <div class="project-image">
+                        <div class="img-placeholder"><i class="fas fa-heartbeat"></i></div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/FadyThabet12/Cardiovascular-Disease-Prediction" target="_blank"
+                                class="btn-icon"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Machine Learning</span>
+                        <h3>Cardiovascular Disease Prediction</h3>
+                        <p>Robust machine learning model designed for predicting cardiovascular disease risks utilizing
+                            extensive healthcare datasets.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>Scikit-learn</span><span>Pandas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card fade-in-up" style="transition-delay: 0.4s;">
+                    <div class="project-image">
+                        <div class="img-placeholder"><i class="fas fa-notes-medical"></i></div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/FadyThabet12/Heart-Disease-Prediction" target="_blank"
+                                class="btn-icon"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Machine Learning</span>
+                        <h3>Heart Disease Prediction</h3>
+                        <p>Accurate healthcare prediction model implemented using robust classification algorithms and
+                            feature engineering.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>Machine Learning</span><span>Scikit-learn</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card fade-in-up" style="transition-delay: 0.5s;">
+                    <div class="project-image">
+                        <div class="img-placeholder"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/FadyThabet12" target="_blank" class="btn-icon"><i
+                                    class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Data Science</span>
+                        <h3>Student Score Prediction</h3>
+                        <p>Statistical regression model analyzing EDA insights to predict students' future academic
+                            performance.</p>
+                        <div class="tech-stack">
+                            <span>Python</span><span>Regression</span><span>EDA</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card fade-in-up" style="transition-delay: 0.6s;">
+                    <div class="project-image">
+                        <div class="img-placeholder"><i class="fas fa-plane"></i></div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/FadyThabet12/Airport-Manage-System" target="_blank"
+                                class="btn-icon"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Database Systems</span>
+                        <h3>Airport Management System</h3>
+                        <p>Fully normalized SQLite relational database system implementing comprehensive CRUD operations
+                            and data integrity checks.</p>
+                        <div class="tech-stack">
+                            <span>SQLite</span><span>Python</span><span>SQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card fade-in-up" style="transition-delay: 0.7s;">
+                    <div class="project-image">
+                        <div class="img-placeholder"><i class="fas fa-users"></i></div>
+                        <div class="project-overlay">
+                            <a href="https://github.com/FadyThabet12/HR-Database-System" target="_blank"
+                                class="btn-icon"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Database Systems</span>
+                        <h3>HR Database System</h3>
+                        <p>Designed a highly normalized Human Resources database featuring SQL reporting and optimized
+                            relational querying.</p>
+                        <div class="tech-stack">
+                            <span>SQL</span><span>SQLite</span><span>Python</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section class="certificates section" id="certificates">
+        <div class="container">
+            <h2 class="section-title fade-in">Certifications & <span>Courses</span></h2>
+            <div class="cert-grid">
+                <div class="cert-card glass-card fade-in-up"><i class="fas fa-award neon-icon"></i><span>Python for Data
+                        Science and Machine Learning</span></div>
+                <div class="cert-card glass-card fade-in-up"><i class="fas fa-award neon-icon"></i><span>Getting Started
+                        with Deep Learning (NVIDIA)</span></div>
+                <div class="cert-card glass-card fade-in-up"><i class="fas fa-award neon-icon"></i><span>Database
+                        Fundamentals (MaharaTech)</span></div>
+                <div class="cert-card glass-card fade-in-up"><i class="fas fa-award neon-icon"></i><span>AI for
+                        Beginners (HP LIFE)</span></div>
+                <div class="cert-card glass-card fade-in-up"><i class="fas fa-award neon-icon"></i><span>Python
+                        Object-Oriented Programming</span></div>
+                <div class="cert-card glass-card fade-in-up"><i class="fas fa-award neon-icon"></i><span>Python in
+                        Depth</span></div>
+                <div class="cert-card glass-card fade-in-up"><i class="fas fa-award neon-icon"></i><span>Introduction to
+                        AI with Machine Learning</span></div>
+                <div class="cert-card glass-card fade-in-up"><i class="fas fa-award neon-icon"></i><span>Mastering OOP
+                        using C++</span></div>
+                <div class="cert-card glass-card fade-in-up"><i class="fas fa-award neon-icon"></i><span>SQL for Data
+                        Analysis</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <h2 class="section-title fade-in">Get In <span>Touch</span></h2>
+            <div class="contact-container glass-card fade-in-up">
+                <div class="contact-info">
+                    <h3>Let's build something intelligent.</h3>
+                    <p>Whether you have a question, a project proposition, or just want to say hi, my inbox is always
+                        open.</p>
+
+                    <div class="contact-item">
+                        <i class="fas fa-envelope neon-icon"></i>
+                        <a href="mailto:fadythabet3@gmail.com">fadythabet3@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone neon-icon"></i>
+                        <a href="tel:+201271469735">+20 127 146 9735</a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/fadythabet1" target="_blank" class="social-btn"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/FadyThabet12" target="_blank" class="social-btn"><i
+                                class="fab fa-github"></i></a>
+                        <a href="mailto:fadythabet3@gmail.com" class="social-btn"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="input-group">
+                        <input type="text" id="name" required placeholder=" ">
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" required placeholder=" ">
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" id="subject" required placeholder=" ">
+                        <label for="subject">Subject</label>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" required placeholder=" " rows="5"></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Send Message <i
+                            class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Fady Thabet. All rights reserved.</p>
+
+        </div>
+    </footer>
+
+    <!-- Custom Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
